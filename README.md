@@ -200,7 +200,7 @@ I'm interested in:
 If you're building something ambitious, I'm probably interested.
 
 <p align="center">
-  <a href="https://avnishsinha.github.io/">🌐 Portfolio</a>
+  <a href="https://avnishsinha-github-io.vercel.app/">🌐 Portfolio</a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/avnishkumarsinha/">💼 LinkedIn</a>
   &nbsp;&nbsp;•&nbsp;&nbsp;

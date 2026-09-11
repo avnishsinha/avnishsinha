@@ -106,6 +106,8 @@ Built around real-time building data, APIs, cloud services, gamification, and mo
 
 **Flutter · APIs · Azure · MVVM · Energy Data**
 
+→ [Explore ecowattch](https://sce.nau.edu/capstone/projects/CS/2025/ecoWattch_S25/)
+
 ---
 
 ### 🧠 NeuroAdapt

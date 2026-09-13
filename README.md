@@ -110,14 +110,6 @@ Built around real-time building data, APIs, cloud services, gamification, and mo
 
 ---
 
-### 🧠 NeuroAdapt
-
-An AI-powered learning concept focused on making education more adaptive to different learning styles and needs.
-
-**AI · Product · Accessibility · Learning**
-
----
-
 ### 🧪 Hackathons & Experiments
 
 I build aggressively during hackathons.
